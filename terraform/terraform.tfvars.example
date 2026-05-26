@@ -1,0 +1,17 @@
+# Copy this file to terraform.tfvars and fill in your values.
+#
+#   cp terraform.tfvars.example terraform.tfvars
+
+alert_email         = "your-email@example.com"
+schedule_expression = "rate(4 hours)"
+
+# Search API credentials — visible dans l'onglet Réseau de ton navigateur
+# sur la page cible (requêtes vers l'API de recherche).
+search_app_id  = "YOUR_SEARCH_APP_ID"
+search_api_key = "YOUR_SEARCH_API_KEY"
+
+# Optional overrides:
+# region              = "eu-west-3"
+# project_name        = "site-brand-monitor"
+# site_url            = "https://www.example-site.com/brands/your-brand"
+# site_base           = "https://www.example-site.com"
